@@ -9,14 +9,14 @@ Developer
    1 Step 1 : Checkout/Clone 
             git clone https://github.com/AjayDonode/angularChatApp.git <br>
    2 Step 2 : change dir to angular-frontend
-            cd angular-frontend
-   3 Step 3 : Run grunt --force
+            cd angular-frontend <br>
+   3 Step 3 : Run grunt --force <br>
    4 Step 4 : Change dir to previous folder 
-            cd..
+            cd..<br>
    5 Step 5 : Run 
-            node app 
+            node app <br>
    6 Step 6 : Check If Errors exists like : Error: Cannot find module 'xxxx'
-            npm install moduleName
+            npm install moduleName <br>
 
 
 
